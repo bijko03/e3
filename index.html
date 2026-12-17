@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E3 · GLOBAL COMMERCE — 자동화·전자책·3D 스튜디오</title>
+<meta name="description" content="E3는 실무 자동화 템플릿과 전자책, 3D 모델링, 글로벌 커머스 디자인 에셋을 만드는 디지털 스튜디오입니다. 국내·해외 채널에서 같은 기준으로 제작하고 판매합니다.">
+<meta name="theme-color" content="#071426">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="E3 · GLOBAL COMMERCE">
+<meta property="og:title" content="E3 · GLOBAL COMMERCE">
+<meta property="og:description" content="실무 자동화 템플릿 · 전자책 · 3D 모델링 · 글로벌 커머스 디자인 에셋.">
+<meta property="og:url" content="https://bijko03.github.io/e3/">
+<link rel="canonical" href="https://bijko03.github.io/e3/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+/* ============ tokens ============ */
+:root{
+  --navy:#071426;
+  --navy-2:#0A1B31;
+  --steel:#0077C8;
+  --royal:#004EA2;
+  --paper:#F8FAFC;
+  --ink:#0B1B2F;
+  --muted:#5A6B84;
+  --line:#E2E9F2;
+  --line-soft:rgba(7,20,38,.07);
+  --white:#FFFFFF;
+  --sans:"Helvetica Neue",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--white);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  word-break:keep-all;-webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,dl,dd{margin:0}
+section[id]{scroll-margin-top:86px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:16px;top:12px}
+:focus-visible{outline:2px solid var(--steel);outline-offset:3px;border-radius:4px}
+
+/* ============ header ============ */
+.hd{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.hd-in{display:flex;align-items:center;justify-content:space-between;height:70px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand .mark{width:36px;height:auto;flex:none}
+.brand .rule{width:1px;height:22px;background:var(--line);flex:none}
+.brand .word{font-size:10.5px;font-weight:600;letter-spacing:.30em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{font-size:11px;font-weight:600;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);transition:color .2s var(--ease)}
+.nav a:hover{color:var(--steel)}
+.hd-cta{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--navy);border:1px solid rgba(7,20,38,.16);border-radius:999px;
+  padding:10px 18px;transition:border-color .2s var(--ease),color .2s var(--ease),background .2s var(--ease);
+}
+.hd-cta:hover{border-color:var(--steel);color:var(--steel);background:rgba(0,119,200,.04)}
+
+/* ============ hero ============ */
+.hero{position:relative;overflow:hidden;background:linear-gradient(158deg,var(--navy-2) 0%,var(--navy) 52%,#050F1D 100%);color:var(--paper)}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:76px 76px;
+  -webkit-mask-image:radial-gradient(80% 70% at 50% 30%,#000 25%,transparent 100%);
+  mask-image:radial-gradient(80% 70% at 50% 30%,#000 25%,transparent 100%);
+}
+.hero::after{
+  content:"";position:absolute;width:620px;height:620px;right:-180px;top:-240px;pointer-events:none;
+  background:radial-gradient(circle,rgba(0,119,200,.22),transparent 68%);
+  filter:blur(6px);
+}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:center;padding:clamp(64px,9vw,118px) 0 clamp(58px,8vw,104px)}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:600;letter-spacing:.30em;text-transform:uppercase;color:rgba(159,198,231,.95)}
+.eyebrow::before{content:"";width:34px;height:1px;background:rgba(0,119,200,.85)}
+.hero h1{
+  margin:26px 0 0;font-size:clamp(33px,4.7vw,60px);line-height:1.16;letter-spacing:-.025em;font-weight:700;
+  text-wrap:balance;
+}
+.hero h1 em{font-style:normal;color:#8FC4E8}
+.lede{margin:24px 0 0;max-width:38em;font-size:clamp(14.5px,1.35vw,16.5px);line-height:1.85;color:rgba(226,233,242,.74)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:36px 0 0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-size:14px;font-weight:600;letter-spacing:-.01em;
+  padding:15px 26px;border-radius:12px;border:1px solid transparent;
+  transition:transform .25s var(--ease),background .25s var(--ease),border-color .25s var(--ease),box-shadow .25s var(--ease);
+}
+.btn .ar{transition:transform .25s var(--ease)}
+.btn:hover .ar{transform:translateX(3px)}
+.btn-solid{background:var(--steel);color:#fff;box-shadow:0 14px 30px -16px rgba(0,119,200,.85)}
+.btn-solid:hover{background:#0069b2;transform:translateY(-2px)}
+.btn-line{color:var(--paper);border-color:rgba(255,255,255,.26)}
+.btn-line:hover{border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.06);transform:translateY(-2px)}
+
+.hero-panel{
+  position:relative;border:1px solid rgba(255,255,255,.11);border-radius:26px;
+  padding:clamp(28px,3.4vw,44px) clamp(24px,3vw,40px);
+  background:
+    radial-gradient(120% 90% at 50% 0%,rgba(0,119,200,.20),transparent 62%),
+    linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  text-align:center;
+}
+.hero-panel .mark{width:min(100%,206px);margin:0 auto;filter:drop-shadow(0 18px 34px rgba(0,0,0,.35))}
+.hero-panel .cap{margin-top:26px;display:grid;gap:8px}
+.hero-panel .cap b{font-size:10.5px;font-weight:600;letter-spacing:.34em;color:rgba(226,233,242,.82);text-transform:uppercase}
+.hero-panel .cap span{font-size:11px;letter-spacing:.20em;color:rgba(143,196,232,.7);text-transform:uppercase}
+.hero-axes{
+  position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);
+  border-top:1px solid rgba(255,255,255,.10);
+}
+.hero-axes div{padding:24px 4px;border-right:1px solid rgba(255,255,255,.08)}
+.hero-axes div:last-child{border-right:0}
+.hero-axes b{display:block;font-size:10.5px;font-weight:600;letter-spacing:.26em;color:rgba(159,198,231,.85);text-transform:uppercase}
+.hero-axes span{display:block;margin-top:8px;font-size:14px;color:rgba(248,250,252,.9)}
+
+/* ============ sections ============ */
+.sec{padding:clamp(62px,8vw,104px) 0}
+.sec-alt{background:var(--paper);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.sec-hd{display:grid;gap:18px;margin-bottom:clamp(38px,4.5vw,58px)}
+.sec-eyebrow{display:flex;align-items:center;gap:12px;font-size:10.5px;font-weight:700;letter-spacing:.30em;text-transform:uppercase;color:var(--steel)}
+.sec-eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+.sec h2{font-size:clamp(25px,3.1vw,38px);line-height:1.28;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+.sec .sub{max-width:46em;color:var(--muted);font-size:15.5px}
+
+.studio{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(30px,5vw,72px);align-items:start}
+.studio p{color:#3C4C63;font-size:15.5px;line-height:1.9}
+.studio p+p{margin-top:18px}
+.steps{display:grid;gap:0;border-top:1px solid var(--line)}
+.steps div{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps b{font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--steel);padding-top:5px}
+.steps strong{display:block;font-size:15px;letter-spacing:-.01em}
+.steps span{display:block;margin-top:4px;font-size:13.5px;color:var(--muted);line-height:1.75}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+  position:relative;display:flex;flex-direction:column;
+  background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px 26px 26px;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease);
+}
+.card::before{content:"";position:absolute;left:26px;right:26px;top:0;height:2px;border-radius:2px;background:var(--steel);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.card:hover{transform:translateY(-5px);border-color:#CFDFEE;box-shadow:0 26px 50px -34px rgba(7,20,38,.45)}
+.card:hover::before{transform:scaleX(1)}
+.card .n{font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--steel)}
+.card h3{margin:16px 0 0;font-size:18.5px;line-height:1.45;letter-spacing:-.02em;font-weight:700}
+.card p{margin:12px 0 0;font-size:14px;line-height:1.85;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 26px;padding:0;list-style:none}
+.tags li{font-size:11.5px;letter-spacing:-.01em;color:var(--royal);background:#EFF6FC;border-radius:6px;padding:5px 9px}
+.card .more{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.card .more .ar{color:var(--steel);transition:transform .25s var(--ease)}
+.card .more:hover .ar{transform:translateX(3px)}
+
+.book{
+  margin-top:22px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;
+  border:1px solid var(--line);border-radius:16px;padding:20px 24px;background:var(--white);
+  transition:border-color .25s var(--ease),background .25s var(--ease);
+}
+.book:hover{border-color:#CFDFEE;background:#FCFDFF}
+.book .bk{font-size:10.5px;font-weight:700;letter-spacing:.22em;color:var(--steel);text-transform:uppercase}
+.book strong{display:block;margin-top:6px;font-size:16px;letter-spacing:-.015em}
+.book span{display:block;margin-top:3px;font-size:13px;color:var(--muted)}
+.book .ar{color:var(--steel)}
+
+.chans{display:grid;border-top:1px solid var(--line)}
+.chan{
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;
+  padding:22px 8px;border-bottom:1px solid var(--line);
+  transition:background .2s var(--ease),padding-left .25s var(--ease);
+}
+.chan:hover{background:#FBFDFF;padding-left:16px}
+.chan .nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.chan .nm strong{font-size:15.5px;letter-spacing:-.015em;font-weight:600}
+.chan .nm em{font-style:normal;font-size:11px;letter-spacing:.06em;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.chan .ds{display:block;margin-top:5px;font-size:13px;color:var(--muted)}
+.chan .ar{color:var(--steel);transition:transform .25s var(--ease)}
+.chan:hover .ar{transform:translateX(4px)}
+
+.band{
+  position:relative;overflow:hidden;border-radius:26px;background:linear-gradient(150deg,#0A1B31,#071426 60%,#05101D);
+  color:var(--paper);padding:clamp(36px,5vw,64px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,4vw,56px);align-items:center;
+}
+.band::after{content:"";position:absolute;width:420px;height:420px;right:-140px;bottom:-220px;background:radial-gradient(circle,rgba(0,119,200,.24),transparent 70%)}
+.band h2{color:var(--paper)}
+.band p{margin-top:16px;color:rgba(226,233,242,.72);font-size:14.5px;line-height:1.85;max-width:34em}
+.band .note{margin-top:20px;font-size:12px;letter-spacing:.02em;color:rgba(143,196,232,.75)}
+.band-links{position:relative;z-index:1;display:grid;gap:10px}
+.band-links a{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 20px;
+  transition:border-color .25s var(--ease),background .25s var(--ease),transform .25s var(--ease);
+}
+.band-links a:hover{border-color:rgba(143,196,232,.6);background:rgba(255,255,255,.06);transform:translateY(-2px)}
+.band-links b{font-size:13.5px;font-weight:600}
+.band-links span{font-size:12px;color:rgba(226,233,242,.62)}
+
+/* ============ footer ============ */
+.ft{border-top:1px solid var(--line-soft);background:var(--paper);padding:clamp(38px,5vw,58px) 0 34px}
+.ft-in{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:start}
+.ft .brand .mark{width:30px}
+.ft .brand .word{color:#7C8AA0}
+.ft .tag{margin-top:18px;font-size:12.5px;color:#7C8AA0;line-height:1.8}
+.ft dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:12.5px;color:#6B7A90;line-height:1.75;text-align:left}
+.ft dt{color:#93A0B2}
+.ft dd{font-variant-numeric:tabular-nums}
+.ft .cr{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#93A0B2}
+
+/* ============ responsive ============ */
+@media (max-width:900px){
+  .nav{display:none}
+  .hero-in{grid-template-columns:1fr;gap:44px}
+  .hero-panel{order:2;max-width:420px;margin:0 auto;width:100%}
+  .studio{grid-template-columns:1fr;gap:34px}
+  .cards{grid-template-columns:1fr;gap:16px}
+  .band{grid-template-columns:1fr}
+  .ft-in{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .brand .word{font-size:9.5px;letter-spacing:.24em}
+  .hero-axes{grid-template-columns:1fr}
+  .hero-axes div{padding:16px 2px;border-right:0;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+  .hero-axes div:last-child{border-bottom:0}
+  .hero-axes span{margin-top:0;font-size:13.5px}
+  .book{grid-template-columns:1fr auto;gap:14px}
+  .book .bk{grid-column:1/-1}
+  .hero-panel{padding:28px 20px}
+  .hero-panel .mark{width:min(100%,168px)}
+  .hero-panel .cap{margin-top:20px}
+  .brand .mark{width:31px}
+  .chan{padding:18px 2px;gap:12px}
+  .chan:hover{padding-left:6px}
+  .ft dl{grid-template-columns:1fr;gap:2px}
+  .ft dd{margin-bottom:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<!-- ============================================================
+     E3 MARK (brand v6) — 인라인 SVG 원본.
+     로고가 v7로 바뀌면 아래 symbol 2개의 path만 교체하면 됩니다.
+     #mark      : 투톤 (라이트 배경용)  E #071426 / 3 #0077C8
+     #mark-inv  : 인버스 (다크 배경용)  E #FFFFFF / 3 #A9CBE6
+     ============================================================ -->
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="mark" viewBox="0 0 50.0038 40">
+      <g transform="matrix(39.373108,0,0,-39.373108,-0.000000,39.686554)">
+        <path fill="#071426" d="M0.0000,0.0000L0.6793,0.0000A0.4030,0.3510 0 0 0 0.5576,0.1800L0.1960,0.1800L0.1960,0.4170L0.6740,0.4170L0.6740,0.5830L0.1960,0.5830L0.1960,0.8200L0.5576,0.8200A0.4030,0.3510 0 0 0 0.6793,1.0000L0.0000,1.0000Z"/>
+        <path fill="#0077C8" d="M0.6424,0.6660A0.3200,0.2680 0 1 0 1.2467,0.6396C1.1772,0.4955 1.1772,0.5045 1.2467,0.3604A0.3200,0.2680 0 1 0 0.6424,0.3340L0.8200,0.3340L0.8200,0.2840A0.1300,0.1080 0 0 1 1.0800,0.2840L1.0800,0.3340C1.0305,0.3835 1.0040,0.4325 0.8740,0.4325L0.8740,0.5675C1.0040,0.5675 1.0305,0.6165 1.0800,0.6660L1.0800,0.7160A0.1300,0.1080 0 0 1 0.8200,0.7160L0.8200,0.6660L0.6424,0.6660Z"/>
+      </g>
+    </symbol>
+    <symbol id="mark-inv" viewBox="0 0 50.0038 40">
+      <g transform="matrix(39.373108,0,0,-39.373108,-0.000000,39.686554)">
+        <path fill="#FFFFFF" d="M0.0000,0.0000L0.6793,0.0000A0.4030,0.3510 0 0 0 0.5576,0.1800L0.1960,0.1800L0.1960,0.4170L0.6740,0.4170L0.6740,0.5830L0.1960,0.5830L0.1960,0.8200L0.5576,0.8200A0.4030,0.3510 0 0 0 0.6793,1.0000L0.0000,1.0000Z"/>
+        <path fill="#A9CBE6" d="M0.6424,0.6660A0.3200,0.2680 0 1 0 1.2467,0.6396C1.1772,0.4955 1.1772,0.5045 1.2467,0.3604A0.3200,0.2680 0 1 0 0.6424,0.3340L0.8200,0.3340L0.8200,0.2840A0.1300,0.1080 0 0 1 1.0800,0.2840L1.0800,0.3340C1.0305,0.3835 1.0040,0.4325 0.8740,0.4325L0.8740,0.5675C1.0040,0.5675 1.0305,0.6165 1.0800,0.6660L1.0800,0.7160A0.1300,0.1080 0 0 1 0.8200,0.7160L0.8200,0.6660L0.6424,0.6660Z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" aria-label="E3 GLOBAL COMMERCE">
+      <svg class="mark" viewBox="0 0 50.0038 40" role="img" aria-label="E3"><use href="#mark"/></svg>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="word">Global&nbsp;&nbsp;Commerce</span>
+    </a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#studio">About</a>
+      <a href="#services">Services</a>
+      <a href="#channels">Channels</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="hd-cta" href="#contact">문의하기</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-in">
+        <div>
+          <p class="eyebrow">E3 · Global Commerce</p>
+          <h1>정확하게 만들고,<br><em>조용히</em> 팔립니다.</h1>
+          <p class="lede">실무 자동화 템플릿과 전자책, 3D 모델링, 글로벌 커머스 디자인 에셋. 국내와 해외 다섯 개 채널에서 같은 기준으로 만들고, 같은 파일로 판매합니다.</p>
+          <div class="cta-row">
+            <a class="btn btn-solid" href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">스마트스토어 · E3 Lab <span class="ar" aria-hidden="true">→</span></a>
+            <a class="btn btn-line" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">전체 채널 허브 <span class="ar" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-hidden="true">
+          <svg class="mark" viewBox="0 0 50.0038 40"><use href="#mark-inv"/></svg>
+          <div class="cap">
+            <b>Global&nbsp;&nbsp;Commerce</b>
+            <span>Korea → Worldwide</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-axes">
+        <div><b>01 Automation</b><span>엑셀 · 서식 · 전자책</span></div>
+        <div><b>02 3D</b><span>모델링 · 맞춤 제작</span></div>
+        <div><b>03 Commerce</b><span>스토어 · 글로벌 채널</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="studio">
+    <div class="wrap">
+      <div class="sec-hd">
+        <p class="sec-eyebrow">Studio</p>
+        <h2>만드는 일과 파는 일을, 한 곳에서.</h2>
+      </div>
+      <div class="studio">
+        <div>
+          <p>E3는 디지털 상품을 만드는 작은 스튜디오입니다. 현장에서 쓰던 표와 서식을 파일로 정리하고, 전자책으로 묶고, 3D로 형태를 만들고, 그 모든 것을 여러 채널에 같은 이름으로 올립니다.</p>
+          <p>상품 하나를 여러 채널에 올려 유입을 한 곳으로 모읍니다. 가격은 원가와 시장가를 지키는 선에서 낮게, 설명은 과장 없이. 그래서 한 번 산 사람이 다시 찾습니다.</p>
+        </div>
+        <div class="steps">
+          <div><b>01</b><div><strong>제작</strong><span>쓰는 사람의 동선을 먼저 봅니다. 예쁜 파일보다 손이 덜 가는 파일.</span></div></div>
+          <div><b>02</b><div><strong>검증</strong><span>내보내기 전에 열어 보고, 받은 사람이 다시 열 수 있는지까지 확인합니다.</span></div></div>
+          <div><b>03</b><div><strong>판매</strong><span>국내 스토어와 해외 마켓을 동시에 열어 두고, 채널마다 같은 기준을 유지합니다.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="services">
+    <div class="wrap">
+      <div class="sec-hd">
+        <p class="sec-eyebrow">Services</p>
+        <h2>세 개의 축</h2>
+        <p class="sub">서로 다른 상품처럼 보이지만 같은 방식으로 만듭니다. 필요한 사람이 바로 쓸 수 있게, 파일 그대로.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="n">01</span>
+          <h3>실무 자동화 · 전자책</h3>
+          <p>매일 반복하는 표와 서식 대신, 열자마자 쓰는 파일을 만듭니다. 함수와 서식은 잠가 두고, 채울 칸만 남깁니다.</p>
+          <ul class="tags">
+            <li>엑셀 템플릿 12종</li>
+            <li>실무 전자책</li>
+            <li>PDF · XLSX</li>
+          </ul>
+          <a class="more" href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">스토어에서 보기 <span class="ar" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <span class="n">02</span>
+          <h3>3D 모델링 · 맞춤 제작</h3>
+          <p>전시·제품 모델링부터 인쇄용 파일, 맞춤 축하 영상 카드까지. 도면이 없어도 형태를 먼저 확인하고 진행합니다.</p>
+          <ul class="tags">
+            <li>제품 · 전시 3D</li>
+            <li>STL · OBJ</li>
+            <li>맞춤 영상 카드</li>
+          </ul>
+          <a class="more" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">제작 문의 <span class="ar" aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <span class="n">03</span>
+          <h3>글로벌 커머스 · 디지털 에셋</h3>
+          <p>같은 파일을 국내 스토어와 해외 마켓에 동시에 올립니다. 채널이 늘어도 설명과 가격 기준은 하나로 유지합니다.</p>
+          <ul class="tags">
+            <li>스마트스토어</li>
+            <li>해외 마켓</li>
+            <li>디자인 에셋</li>
+          </ul>
+          <a class="more" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">채널 허브 <span class="ar" aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <a class="book" href="https://bookk.co.kr/bookStore/6b20af0545f398d94f11a0ca" target="_blank" rel="noopener">
+        <span class="bk">Selected</span>
+        <div>
+          <strong>『라인은 조용히 늙는다』</strong>
+          <span>부크크 전자책 · 소설</span>
+        </div>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" id="channels">
+    <div class="wrap">
+      <div class="sec-hd">
+        <p class="sec-eyebrow">Channels</p>
+        <h2>공식 채널</h2>
+        <p class="sub">직접 운영하는 주소만 연결합니다. 그 밖의 이름으로 판매하거나 연락하지 않습니다.</p>
+      </div>
+      <div class="chans">
+        <a class="chan" href="https://smartstore.naver.com/e3lab" target="_blank" rel="noopener">
+          <div>
+            <span class="nm"><strong>스마트스토어 · E3 Lab</strong><em>smartstore.naver.com/e3lab</em></span>
+            <span class="ds">실무 템플릿 · 전자책 · 디지털 상품</span>
+          </div>
+          <span class="ar" aria-hidden="true">→</span>
+        </a>
+        <a class="chan" href="https://bookk.co.kr/bookStore/6b20af0545f398d94f11a0ca" target="_blank" rel="noopener">
+          <div>
+            <span class="nm"><strong>부크크 전자책</strong><em>bookk.co.kr</em></span>
+            <span class="ds">『라인은 조용히 늙는다』 · PDF 전자책</span>
+          </div>
+          <span class="ar" aria-hidden="true">→</span>
+        </a>
+        <a class="chan" href="https://litt.ly/ppyororong" target="_blank" rel="noopener">
+          <div>
+            <span class="nm"><strong>통합 링크 허브</strong><em>litt.ly/ppyororong</em></span>
+            <span class="ds">모든 채널을 한 페이지에</span>
+          </div>
+          <span class="ar" aria-hidden="true">→</span>
+        </a>
+        <a class="chan" href="https://www.youtube.com/@ppyororong-lab" target="_blank" rel="noopener">
+          <div>
+            <span class="nm"><strong>유튜브</strong><em>@ppyororong-lab</em></span>
+            <span class="ds">제작 과정과 짧은 사용법</span>
+          </div>
+          <span class="ar" aria-hidden="true">→</span>
+        </a>
+        <a class="chan" href="https://iljalro-lab.tistory.com" target="_blank" rel="noopener">
+          <div>
+            <span class="nm"><strong>블로그</strong><em>iljalro-lab.tistory.com</em></span>
+            <span class="ds">채널 운영과 실무 기록</span>
+          </div>
+          <span class="ar" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <p class="sec-eyebrow" style="color:#8FC4E8">Contact</p>
+          <h2>맞춤 제작과 제휴 문의</h2>
+          <p>기업용 템플릿, 전시·제품 3D, 대량 구매, 채널 제휴를 받습니다. 필요한 파일 형식과 일정을 함께 적어 주시면 바로 답장드립니다.</p>
+          <p class="note">통화 상담은 하지 않습니다 · 메일과 스토어 톡톡으로만 답장합니다</p>
+        </div>
+        <div class="band-links">
+          <a href="mailto:bijko03@naver.com?subject=E3%20%EB%AC%B8%EC%9D%98">
+            <b>bijko03@naver.com</b><span>이메일 →</span>
+          </a>
+          <a href="tel:+821092304675">
+            <b>010-9230-4675</b><span>문자 →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 50.0038 40" role="img" aria-label="E3"><use href="#mark"/></svg>
+          <span class="rule" aria-hidden="true"></span>
+          <span class="word">Global&nbsp;&nbsp;Commerce</span>
+        </div>
+        <p class="tag">실무 자동화 템플릿 · 전자책 · 3D 모델링 · 글로벌 커머스 디자인 에셋</p>
+      </div>
+      <dl>
+        <dt>상호</dt><dd>이쓰리(E3)</dd>
+        <dt>대표</dt><dd>이정빈 (Lee JeongBeen)</dd>
+        <dt>사업자등록번호</dt><dd>397-27-02175</dd>
+        <dt>통신판매업신고</dt><dd>2026-강원영월-00096</dd>
+        <dt>사업장</dt><dd>강원특별자치도 영월군 영월읍 하송로 146-25, 103동 2502호</dd>
+        <dt>이메일</dt><dd>bijko03@naver.com</dd>
+        <dt>연락처</dt><dd>010-9230-4675</dd>
+      </dl>
+    </div>
+    <div class="cr">
+      <span>© 2026 E3 · Global Commerce</span>
+      <span>Korea → Worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"이쓰리(E3)","alternateName":"E3 Global Commerce","url":"https://bijko03.github.io/e3/","email":"bijko03@naver.com","telephone":"+82-10-9230-4675","founder":{"@type":"Person","name":"이정빈"},"address":{"@type":"PostalAddress","addressCountry":"KR","addressRegion":"강원특별자치도","addressLocality":"영월군 영월읍","streetAddress":"하송로 146-25, 103동 2502호"},"sameAs":["https://smartstore.naver.com/e3lab","https://litt.ly/ppyororong","https://bookk.co.kr/bookStore/6b20af0545f398d94f11a0ca"]}
+</script>
+</body>
+</html>
