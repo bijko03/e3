@@ -1,0 +1,44 @@
+<p><img src="https://bijko03.github.io/e3/ks-cad/img/p2_cover.png" alt="KS 깊은홈 볼베어링 6000번대 치수표" style="max-width:100%;" /></p>
+<p>볼베어링은 종류가 워낙 많아서 검색하다 지치기 쉽습니다. 그중 기계 설계·3D 프린터·취미 제작에서 가장 많이 쓰는 것이 <strong>깊은홈 볼베어링(딥 그루브 볼 베어링) 608·6000·6200·6201·6202</strong>입니다. 이 글에서는 KS B 2023 / KS B 2016(경계 치수) 기준으로 <strong>d(내경) · D(외경) · B(폭)</strong>을 정리하고, 직접 만든 실치수 DXF·STEP 샘플을 무료로 올려 둡니다.</p>
+<h2>1. KS 깊은홈 볼베어링 6000번대 치수표 (d·D·B)</h2>
+<table>
+<thead><tr><th>베어링 번호</th><th>d (내경)</th><th>D (외경)</th><th>B (폭)</th><th>r (min, 모따기)</th><th>볼 지름 Dw</th><th>볼 수 Z</th></tr></thead>
+<tbody>
+<tr><td><strong>608</strong></td><td>8</td><td>22</td><td>7</td><td>0.3</td><td>3.969</td><td>7</td></tr>
+<tr><td><strong>6000</strong></td><td>10</td><td>26</td><td>8</td><td>0.3</td><td>4.762</td><td>7</td></tr>
+<tr><td><strong>6200</strong></td><td>10</td><td>30</td><td>9</td><td>0.6</td><td>5.556</td><td>7</td></tr>
+<tr><td><strong>6201</strong></td><td>12</td><td>32</td><td>10</td><td>0.6</td><td>5.556</td><td>7</td></tr>
+<tr><td><strong>6202</strong></td><td>15</td><td>35</td><td>11</td><td>0.6</td><td>5.556</td><td>8</td></tr>
+</tbody>
+</table>
+<p><img src="https://bijko03.github.io/e3/ks-cad/img/p2_table.png" alt="KS B 2023 깊은홈 볼베어링 608 6000 6200 6201 6202 치수표" style="max-width:100%;" /></p>
+<p>숫자를 읽는 법은 간단합니다. <strong>6000번대</strong>는 단열 깊은홈 볼베어링을 뜻하고, 뒤 두 자리는 크기 계열을 나타냅니다. 예를 들어 6202는 15×35×11 mm, 608은 8×22×7 mm입니다. 608은 스케이트보드·3D 프린터·소형 모터에서 특히 많이 보게 됩니다.</p>
+<h2>2. d·D·B를 어디에 쓰나 — 실무 체크 포인트</h2>
+<ul>
+<li><strong>d (내경)</strong> — 축 지름입니다. 축은 보통 h6~k6 공차로 맞추며, 3D 프린터에서는 축 홀을 d보다 0.1~0.2 mm 크게 잡기도 합니다.</li>
+<li><strong>D (외경)</strong> — 하우징 보어 지름입니다. J7·H7 등 억지·중간 끼워맞춤을 적용합니다.</li>
+<li><strong>B (폭)</strong> — 베어링 두께입니다. 끼워 넣을 때는 B보다 약간 여유를 두거나, 반대쪽에 서클립·스페이서로 눌러 줍니다.</li>
+<li><strong>r (모따기)</strong> — 모서리 라운드 최소값입니다. 하우징 모서리 반경보다 r이 커야 간섭이 생기지 않습니다.</li>
+</ul>
+<h2>3. 3D 모델은 어떻게 생겼나</h2>
+<p>깊은홈 볼베어링은 <strong>내륜 · 외륜 · 볼 · 케이지</strong>로 이루어집니다. 볼 중심이 지나는 피치 원 지름은 (d + D) ÷ 2입니다. 예를 들어 6202(d 15, D 35)는 피치 원 지름 25 mm, 그 위에 지름 5.556 mm 볼이 8개 놓입니다.</p>
+<p><img src="https://bijko03.github.io/e3/ks-cad/img/p2_3d.png" alt="깊은홈 볼베어링 608 6202 STEP 3D 모델" style="max-width:100%;" /></p>
+<p>볼의 지름(Dw)과 볼 수(Z)는 모델링에 필요한 <strong>참고값</strong>이며, 실제 제조사(NSK·SKF·FAG 등)의 제품마다 조금씩 다를 수 있습니다. 치수 설계에는 d·D·B·r을 기준으로 잡으세요.</p>
+<h2>4. 2D 도면(.dxf)에는 무엇이 들어 있나</h2>
+<p>단면도(내륜·외륜·볼 단면과 그루브 호)와 정면도(외경·내경·피치 원·볼 배치)를 한 장에 담았습니다. 치수 d·D·B와 모따기 r, 볼 지름·볼 수가 표기되어 있습니다.</p>
+<p><img src="https://bijko03.github.io/e3/ks-cad/img/p2_dxf_bearing.png" alt="깊은홈 볼베어링 6202 2D DXF 도면" style="max-width:100%;" /></p>
+<h2>5. 무료 샘플 다운로드 (.dxf · .step)</h2>
+<p>6202(15×35×11) 한 종을 <strong>무료 샘플</strong>로 올려 둡니다. 회원가입 없이 받을 수 있습니다.</p>
+<ul>
+<li><a href="https://bijko03.github.io/e3/ks-cad/files/KS_free_sample_bearing.zip" target="_blank" rel="noopener"><strong>볼베어링 6202 샘플 ZIP 받기</strong></a> (DXF + STEP)</li>
+<li>개별 다운로드: <a href="https://bijko03.github.io/e3/ks-cad/files/KS_bearing_6202.dxf">KS_bearing_6202.dxf</a> · <a href="https://bijko03.github.io/e3/ks-cad/files/KS_bearing_6202.step">KS_bearing_6202.step</a></li>
+</ul>
+<p>DXF는 AutoCAD·FreeCAD·LibreCAD에서, STEP은 SolidWorks·Fusion 360·Inventor·CATIA·FreeCAD에서 열립니다. <strong>.dwg</strong>가 필요하면 DXF를 CAD에서 연 뒤 「다른 이름으로 저장 → DWG」로 저장하세요.</p>
+<h2>6. 5종 전체 + 볼트·너트·와셔까지 — 올인원 20종 팩</h2>
+<p>무료 샘플은 6202 한 종이지만, <strong>608·6000·6200·6201·6202 5종 전체</strong>와 육각볼트·육각너트·평와셔 15종을 합친 <strong>20종 올인원 팩</strong>(DXF 20 + STEP 20 + 규격 치수표 엑셀)을 3,900원에 판매합니다.</p>
+<p>👇 전체 파일은 판매처에서 받을 수 있습니다.<br />
+<a href="https://smartstore.naver.com/e3lab/products/13960610817" target="_blank" rel="noopener">스마트스토어 「이쓰리 랩」 — KS 기계요소 20종 2D·3D CAD 팩 (3,900원)</a><br />
+<a href="https://ctee.kr/item/store/128986" target="_blank" rel="noopener">크티(CTEE) — 같은 팩 즉시 다운로드</a><br />
+1탄 「KS 육각볼트·너트·평와셔 치수표」: <a href="https://iljalro-lab.tistory.com/entry/ks-hex-bolt-nut-washer-dimensions" target="_blank" rel="noopener">글 보러 가기</a><br />
+다른 템플릿·자료 모음: <a href="https://litt.ly/ppyororong" target="_blank" rel="noopener">litt.ly/ppyororong</a></p>
+<p><em>이 글은 AI의 도움을 받아 작성했습니다. 치수는 KS 표준(KS B 2023 · KS B 2016)에 따른 참고값이며, 설계·제작 전 최신 KS 표준 원문의 개정 여부를 확인하세요.</em></p>
