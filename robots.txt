@@ -1,0 +1,23 @@
+# E3 · Global Commerce (https://bijko03.github.io/e3/)
+# 검색엔진과 AI 검색·인용 크롤러 모두에 열어 둡니다.
+# 참고: 크롤러가 실제로 읽는 표준 위치는 호스트 루트(https://bijko03.github.io/robots.txt)이며,
+#       그 파일에서도 이 경로와 AI 크롤러를 허용하고 sitemap.xml을 안내합니다.
+
+User-agent: *
+Allow: /
+
+# ── AI 검색·인용 크롤러 (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot 등 전부 허용)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://bijko03.github.io/e3/sitemap.xml
+Sitemap: https://bijko03.github.io/sitemap.xml
