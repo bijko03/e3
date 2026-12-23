@@ -10,21 +10,34 @@
   .phone{width:390px;border-radius:26px;overflow:hidden;border:7px solid #0b1526;background:#fff;box-shadow:0 10px 34px rgba(10,25,50,.22);}
   .bar{height:30px;background:#0b1526;display:flex;align-items:center;justify-content:center;}
   .bar i{display:block;width:96px;height:12px;border-radius:8px;background:#1d2c44;}
-  iframe{display:block;width:390px;height:4600px;border:0;}
+  iframe{display:block;width:390px;height:120px;border:0;}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="phone" id="phone">
     <div class="bar"><i></i></div>
-    <iframe id="f" src="sample_coupang_preview.html" title="쿠팡 상세페이지 샘플 390px" onload="fit()"></iframe>
+    <iframe id="f" src="sample_coupang_preview.html" title="쿠팡 상세페이지 샘플 390px"></iframe>
   </div>
 </div>
 <script>
-function fit(){
-  try{var f=document.getElementById('f');var h=f.contentDocument.documentElement.scrollHeight;f.style.height=h+'px';}catch(e){}
-}
-window.addEventListener('load', fit);
+(function(){
+  var f=document.getElementById('f');
+  function fit(){
+    try{
+      var d=f.contentDocument;
+      if(!d||!d.body) return;
+      d.querySelectorAll('img').forEach(function(i){i.loading='eager';});
+      var h=Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
+      if(h>120) f.style.height=h+'px';
+    }catch(e){}
+  }
+  f.addEventListener('load', function(){
+    fit();
+    var n=0;
+    var t=setInterval(function(){ fit(); if(++n>40) clearInterval(t); }, 400);
+  });
+})();
 </script>
 </body>
 </html>
