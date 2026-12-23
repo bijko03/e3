@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이쓰리 E3 상세 미리보기 — 모바일 390px</title>
+<style>
+  html,body{margin:0;padding:0;background:#e9edf3;}
+  .wrap{display:flex;justify-content:center;padding:22px 0;}
+  .phone{width:390px;border-radius:26px;overflow:hidden;border:7px solid #0b1526;background:#fff;box-shadow:0 10px 34px rgba(10,25,50,.22);}
+  .bar{height:30px;background:#0b1526;display:flex;align-items:center;justify-content:center;}
+  .bar i{display:block;width:96px;height:12px;border-radius:8px;background:#1d2c44;}
+  iframe{display:block;width:390px;height:4600px;border:0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="phone" id="phone">
+    <div class="bar"><i></i></div>
+    <iframe id="f" src="sample_coupang_preview.html" title="쿠팡 상세페이지 샘플 390px" onload="fit()"></iframe>
+  </div>
+</div>
+<script>
+function fit(){
+  try{var f=document.getElementById('f');var h=f.contentDocument.documentElement.scrollHeight;f.style.height=h+'px';}catch(e){}
+}
+window.addEventListener('load', fit);
+</script>
+</body>
+</html>
